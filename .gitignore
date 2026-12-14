@@ -1,3 +1,5 @@
 project-info
 .claude-orch
 .qodo
+
+__pycache__
