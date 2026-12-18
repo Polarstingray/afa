@@ -43,7 +43,7 @@ def delete(w: str, rng: random.Random) -> str:
 
 
 def make_typo(w: str, rng: random.Random) -> str:
-    return rng.choice([adjacent_sub, transpose, delete])(w, rng)
+    return rng.choice([adj_sub, transpose, delete])(w, rng)
 
 
 
