@@ -7,3 +7,7 @@ __pycache__/
 *venv/
 *.csv
 *.png
+
+docs
+report
+tests
