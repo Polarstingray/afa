@@ -9,6 +9,10 @@ description = "AI Fuzzy Autocomplete. A* search over an edit graph"
 requires-python = ">=3.10"
 dependencies = []
 
+[project.optional-dependencies]
+dev = ["pytest"]
+plot = ["matplotlib"]
+
 [project.scripts]
 afa = "afa.cli:main"
 

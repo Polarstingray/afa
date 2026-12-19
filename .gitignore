@@ -1,3 +1,12 @@
 project-info
 .claude-orch
 .qodo
+__pycache__/
+*.egg-info/
+.pytest_cache/
+*venv/
+*.csv
+*.png
+
+docs
+report
